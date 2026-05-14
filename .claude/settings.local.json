@@ -1,0 +1,31 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ls \"C:/Users/ABC-5070/Desktop/websitesi\" 2>&1; echo \"---\"; ls \"C:/Users/ABC-5070/Desktop/sonai_asistan_workspace6 - app\" 2>&1 | head -50)",
+      "Bash(Get-ChildItem -Force)",
+      "Bash(Select-Object Name)",
+      "Bash(npm --version)",
+      "Bash(pnpm --version)",
+      "Bash(where node *)",
+      "Bash(npm install *)",
+      "Bash(npx tsc *)",
+      "Bash(npx next *)",
+      "Bash(npm audit *)",
+      "Bash(npm view *)",
+      "Bash(xxd)",
+      "Bash(grep -E \"\\\\.py$|^d\")",
+      "Bash(py --version)",
+      "Bash('C:/Users/ABC-5070/Desktop/sonai_asistan_workspace6 - app/.venv/Scripts/python.exe' -c 'import nibabel, skimage, trimesh; print\\('\\\\''nibabel'\\\\'', nibabel.__version__\\); print\\('\\\\''skimage'\\\\'', skimage.__version__\\); print\\('\\\\''trimesh'\\\\'', trimesh.__version__\\)')",
+      "Bash('C:/Users/ABC-5070/Desktop/sonai_asistan_workspace6 - app/.venv/Scripts/python.exe' -c 'import nibabel; print\\('\\\\''nibabel'\\\\'', nibabel.__version__\\)')",
+      "Bash('C:/Users/ABC-5070/Desktop/sonai_asistan_workspace6 - app/.venv/Scripts/python.exe' -c 'import skimage; print\\('\\\\''skimage'\\\\'', skimage.__version__\\)')",
+      "Bash('C:/Users/ABC-5070/Desktop/sonai_asistan_workspace6 - app/.venv/Scripts/python.exe' -m pip install --quiet trimesh pygltflib)",
+      "Bash('C:/Users/ABC-5070/Desktop/sonai_asistan_workspace6 - app/.venv/Scripts/python.exe' scripts/build_organ_models.py)",
+      "Bash('C:/Users/ABC-5070/Desktop/sonai_asistan_workspace6 - app/.venv/Scripts/python.exe' -m pip install --quiet fast-simplification)",
+      "Bash(xargs grep -l \"lobe\\\\|Lobe\")",
+      "Bash(npx --no-install vercel --version)",
+      "Bash(git -C \"C:/Users/ABC-5070/Desktop/websitesi\" status --short)",
+      "Bash(ls \"C:/Users/ABC-5070/Desktop/2ai_asistan_workspace6 - app/\" 2>&1 | head -20; echo \"---\"; ls -la \"C:/Users/ABC-5070/Desktop/2ai_asistan_workspace6 - app/system_architecture.svg\" 2>&1)",
+      "Bash(cp \"C:/Users/ABC-5070/Desktop/2ai_asistan_workspace6 - app/system_architecture.svg\" \"C:/Users/ABC-5070/Desktop/websitesi/public/system-architecture-source.svg\" 2>&1; ls -la \"C:/Users/ABC-5070/Desktop/websitesi/public/system-architecture-source.svg\")"
+    ]
+  }
+}
