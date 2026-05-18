@@ -149,7 +149,7 @@ export function ArchitectureDiagram() {
       <g>
         <rect className="node" x="920" y="120" width="160" height="80" rx="2" />
         <text className="label" x="1000" y="155" textAnchor="middle">XR çıktı</text>
-        <text className="sub" x="1000" y="172" textAnchor="middle">Unity · VR / AR</text>
+        <text className="sub" x="1000" y="172" textAnchor="middle">VR / AR</text>
       </g>
 
     </svg>

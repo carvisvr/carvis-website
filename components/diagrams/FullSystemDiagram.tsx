@@ -6,7 +6,7 @@ import { prefersReducedMotion } from '@/lib/motion/useReducedMotion';
 /**
  * Full system architecture diagram, mirrors the canonical SVG provided by
  * the project (multi-organ tumor decision-support pipeline + parallel QA
- * pipeline, with patient_context as a shared data store and Unity XR as a
+ * pipeline, with patient_context as a shared data store and an XR viewer as a
  * downstream consumer).
  *
  * Styled with the site's design tokens (no candy colors). Connection lines
@@ -72,7 +72,7 @@ export function FullSystemDiagram() {
         viewBox="0 0 1600 1000"
         className="w-full h-auto min-w-[920px]"
         role="img"
-        aria-label="CARVIS sistem mimarisi: ana boru hattı (görüntü → segmentasyon → metrik → rapor), QA boru hattı, patient_context veri deposu ve Unity XR Viewer dalları"
+        aria-label="CARVIS sistem mimarisi: ana boru hattı (görüntü → segmentasyon → metrik → rapor), QA boru hattı, patient_context veri deposu ve XR görüntüleyici dalları"
       >
         <defs>
           <marker id="arr-light" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
@@ -172,10 +172,10 @@ export function FullSystemDiagram() {
           <text className="sub" x="1500" y="485" textAnchor="middle">rapor · kanıt</text>
         </g>
 
-        {/* Unity XR Viewer (branch) */}
+        {/* XR Görüntüleyici (branch) */}
         <g>
           <rect className="nseg" x="1410" y="610" width="180" height="105" rx="4" />
-          <text className="lbl" x="1500" y="645" textAnchor="middle">Unity XR Görüntüleyici</text>
+          <text className="lbl" x="1500" y="645" textAnchor="middle">XR Görüntüleyici</text>
           <text className="sub" x="1500" y="673" textAnchor="middle">3B tümör + segmentasyon</text>
           <text className="sub" x="1500" y="693" textAnchor="middle">VR / AR (XR modu)</text>
         </g>
@@ -184,7 +184,7 @@ export function FullSystemDiagram() {
         <line className="edge-dash" x1="1500" y1="500" x2="1500" y2="608" markerEnd="url(#arr-light)" />
         <g>
           <rect className="badge" x="1442" y="538" width="116" height="22" rx="4" />
-          <text className="badge-text" x="1500" y="553" textAnchor="middle">Unity'de aç</text>
+          <text className="badge-text" x="1500" y="553" textAnchor="middle">XR'da aç</text>
         </g>
 
         {/* Mask invalid → Reject (top branch) */}

@@ -8,7 +8,7 @@ import { Quote } from '@/components/ui/Quote';
 export const metadata: Metadata = {
   title: 'Teknoloji: Mimari ve bileşenler',
   description:
-    'Segmentasyon, anatomik lokalizasyon, bağlam-kilitli soru-cevap, hibrit raporlama ve Unity XR görüntüleyici dahil tüm CARVIS mimarisinin teknik açıklaması.',
+    'Segmentasyon, anatomik lokalizasyon, bağlam-kilitli soru-cevap, hibrit raporlama ve XR görüntüleyici dahil tüm CARVIS mimarisinin teknik açıklaması.',
 };
 
 const segDetails = [
@@ -26,7 +26,7 @@ const segDetails = [
     body:
       'Segmentasyon çıktısı kantitatif kalite kontrolden geçer: maskenin bağlı bileşen yapısı, hacim aralığı ve belirsizlik dağılımı eşiklere göre değerlendirilir.',
     sub:
-      'Geçerli sayılmayan maskeler için akış erken sonlandırılır ("reject path"). Sistem, kötü maske üzerinden iç-tutarlı ama klinik olarak yanıltıcı bir rapor üretmek yerine açıkça başarısız olur.',
+      'Geçerli sayılmayan maskeler için akış erken sonlandırılır ("reject path"). Sistem, kusurlu maske üzerinden iç-tutarlı ama klinik olarak yanıltıcı bir rapor üretmek yerine açıkça başarısız olur.',
     closing:
       'Bu, "tüm aşağı akış açıklama kalitesi segmentasyon kalitesine bağlıdır" prensibinin pratik uygulamasıdır.',
   },
@@ -67,13 +67,13 @@ const segDetails = [
       'Bu yaklaşım, raporun klinik açıdan güvenli bir minimum yapı korumasını ve dil modeli çıktısının yapısal denetim altında kalmasını hedefler.',
   },
   {
-    title: 'Unity XR Görüntüleyici',
+    title: 'XR Görüntüleyici',
     body:
-      'Akışın çıktısı Unity XR Viewer aracılığıyla VR/AR modlarında üç boyutlu olarak incelenebilir. Tümör maskesi, anatomik referans katmanı ve metrik etiketleri sahnede birlikte sunulur.',
+      'Akışın çıktısı XR görüntüleyici aracılığıyla VR/AR modlarında üç boyutlu olarak incelenebilir. Tümör maskesi, anatomik referans katmanı ve metrik etiketleri sahnede birlikte sunulur.',
     sub:
       'Bu bileşen ana karar akışının üstünde isteğe bağlı bir görselleştirme dalıdır; eğitim ortamlarında ve karmaşık vakaların hekimler arası tartışmasında kullanılmak üzere tasarlanmıştır.',
     closing:
-      'Unity XR sahnesi, raporun yanında kanıt katmanı olarak işlev görür. Web tanıtım sitesinde gördüğünüz Three.js tabanlı atlas, masaüstü uygulamadaki XR görüntüleyicinin tarayıcı eşdeğeridir.',
+      'XR sahnesi, raporun yanında kanıt katmanı olarak işlev görür. Web tanıtım sitesinde gördüğünüz Three.js tabanlı atlas, masaüstü uygulamadaki XR görüntüleyicinin tarayıcı eşdeğeridir.',
   },
 ];
 
@@ -84,7 +84,7 @@ export default function TechnologyPage() {
         <SectionHeader
           eyebrow="Teknoloji"
           title="Görüntüden rapora yedi katmanlı akış ve paralel Q&A hattı"
-          lead="CARVIS, her katmanı ayrıştırılabilir biçimde tasarlanmış bir karar destek prototipidir. Aşağıdaki yığın şeması klinik veri akışının soldan sağa hangi bileşenlerden geçtiğini özetler; tam sistem mimarisi ise bunun ardından, karar dalları ve Unity XR dahil olmak üzere ayrıntılandırılır."
+          lead="CARVIS, her katmanı ayrıştırılabilir biçimde tasarlanmış bir karar destek prototipidir. Aşağıdaki yığın şeması klinik veri akışının soldan sağa hangi bileşenlerden geçtiğini özetler; tam sistem mimarisi ise bunun ardından, karar dalları ve XR çıktı dahil olmak üzere ayrıntılandırılır."
         />
 
         <div className="grid md:grid-cols-2 gap-10 items-start">
@@ -151,7 +151,7 @@ export default function TechnologyPage() {
 
       <section className="container-prose section border-t hairline">
         <Quote cite="CARVIS · Karar dalları prensibi">
-          Sistem, kötü maskenin üzerinden iç-tutarlı görünen yanıltıcı bir rapor üretmek yerine
+          Sistem, kusurlu maskenin üzerinden iç-tutarlı görünen yanıltıcı bir rapor üretmek yerine
           akışı erken sonlandırır. Atlas güveni düşükse dilini yumuşatır. Yüksek-risk bir soru
           için yanıt üretmeyi reddeder. Karar dalları, sistemin güvenliğinin kalbidir.
         </Quote>

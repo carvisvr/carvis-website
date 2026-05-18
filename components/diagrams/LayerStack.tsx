@@ -1,6 +1,6 @@
 export function LayerStack() {
   const layers = [
-    { label: 'XR görüntüleyici', sub: 'Unity · VR / AR (Meta Quest 3)' },
+    { label: 'XR görüntüleyici', sub: 'VR / AR (Meta Quest 3)' },
     { label: 'Klinisyen arayüzü', sub: 'Electron + React' },
     { label: 'Rapor üretim katmanı', sub: 'Deterministik iskelet + sınırlı LLM' },
     { label: 'Bağlam-kilitli Q&A', sub: 'Qwen2.5-7B (llama.cpp)' },

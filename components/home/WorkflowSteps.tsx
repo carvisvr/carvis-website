@@ -45,8 +45,8 @@ const steps: Step[] = [
     num: '06',
     title: 'XR çıktı',
     body:
-      'Rapor + segmentasyon Unity XR Viewer aracılığıyla VR/AR modunda incelenebilir. Eğitim ve hekimler arası tartışma için isteğe bağlı çıktı.',
-    meta: 'Unity · VR/AR',
+      'Rapor + segmentasyon XR görüntüleyici aracılığıyla VR/AR modunda incelenebilir. Eğitim ve hekimler arası tartışma için isteğe bağlı çıktı.',
+    meta: 'VR/AR',
   },
 ];
 

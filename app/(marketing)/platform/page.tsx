@@ -49,10 +49,10 @@ const features = [
     meta: '6 sabit bölüm',
   },
   {
-    title: 'Unity XR Görüntüleyici',
+    title: 'XR Görüntüleyici',
     body:
       'Akışın çıktısı VR/AR modlarında üç boyutlu olarak incelenebilir. Tümör maskesi, anatomik referans katmanı ve metrik etiketleri sahnede birlikte sunulur; eğitim ve hekimler arası tartışma için tasarlanmıştır.',
-    meta: 'Unity · VR/AR',
+    meta: 'VR/AR',
   },
   {
     title: 'Çevrimdışı dağıtım',
