@@ -26,7 +26,6 @@ export function Hero() {
     const title = r.querySelector('[data-anim="title"]');
     const sub = r.querySelectorAll('[data-anim="sub"]');
     const ctas = r.querySelectorAll('[data-anim="cta"]');
-    const note = r.querySelector('[data-anim="note"]');
 
     const tl = anime.timeline({ easing: ease.out });
     if (title) {
@@ -47,9 +46,6 @@ export function Hero() {
         420
       );
     }
-    if (note) {
-      tl.add({ targets: note, opacity: [0, 1], duration: 300 }, 680);
-    }
   };
 
   useEffect(() => {
@@ -65,11 +61,11 @@ export function Hero() {
           Klinik radyoloji için karar destek
         </div>
         <h1 className="h-hero text-balance" data-anim="title" style={{ opacity: 0 }}>
-          Üç organ alanında entegre bir yapay zekâ karar destek platformu
+          Üç organ alanı için entegre bir yapay zekâ karar destek platformu
         </h1>
         <p className="lead mt-6 max-w-2xl" data-anim="sub" style={{ opacity: 0 }}>
-          CARVIS; beyin, karaciğer ve akciğer için otomatik segmentasyonu, üç boyutlu anatomik incelemeyi
-          ve yapılandırılmış rapor üretimini çevrimdışı bir iş istasyonu uygulamasında birleştirir.
+          CARVIS; beyin, karaciğer ve akciğer için otomatik segmentasyon, üç boyutlu anatomik inceleme
+          ve yapılandırılmış rapor üretimini tek bir çevrimdışı iş istasyonu uygulamasında birleştirir.
         </p>
 
         <div className="mt-6 flex flex-wrap gap-x-6 gap-y-2 text-[11px] font-mono text-muted uppercase tracking-[0.14em]" data-anim="sub" style={{ opacity: 0 }}>
@@ -88,9 +84,6 @@ export function Hero() {
           </span>
         </div>
 
-        <div className="mt-12 text-[12px] text-muted font-mono" data-anim="note" style={{ opacity: 0 }}>
-          Araştırma ve eğitim amaçlı prototip. Tanı aracı değildir.
-        </div>
       </div>
     </section>
   );

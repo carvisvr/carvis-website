@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import { OrganExplorer } from '@/components/organ-viewer/OrganExplorer';
 
 export const metadata: Metadata = {
-  title: 'Beyin modülü — Etkileşimli atlas',
+  title: 'Beyin modülü: Etkileşimli atlas',
   description:
     'BraTS protokolünde çoklu-modaliteli MR ile gliom segmentasyonu ve Harvard-Oxford atlas üzerinde anatomik lokalizasyon. Bir bölgeye tıklayarak işlevini ve ilgili patolojileri inceleyin.',
 };
@@ -26,9 +26,6 @@ export default function BrainPage() {
           Bu sayfadaki üç boyutlu görselleştirme tanıtım amaçlı şematik bir modeldir. CARVIS uygulamasında
           segmentasyon, hastaya özel hacim verisi üzerinde nnU-Net ile çalıştırılır; lokalizasyon Harvard-Oxford
           atlasının MNI152 uzayına kayıt edilmiş haline göre yapılır.
-        </p>
-        <p className="mt-3">
-          Bu prototip araştırma ve eğitim amaçlıdır; bağımsız bir tanı aracı değildir.
         </p>
       </div>
     </div>

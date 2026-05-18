@@ -1,6 +1,6 @@
 import type { MetadataRoute } from 'next';
 
-const site = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://carvis.health';
+const site = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://www.carvisvr.com';
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const routes = [
@@ -9,8 +9,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/brain',
     '/liver',
     '/lung',
+    '/viewer',
+    '/immersive-vr',
     '/technology',
     '/results',
+    '/publication',
     '/team',
     '/contact',
   ];

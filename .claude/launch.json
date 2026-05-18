@@ -3,8 +3,8 @@
   "configurations": [
     {
       "name": "carvis-dev",
-      "runtimeExecutable": "npm",
-      "runtimeArgs": ["run", "dev"],
+      "runtimeExecutable": "cmd",
+      "runtimeArgs": ["/c", "cd /d websitesi && npm run dev"],
       "port": 3100,
       "autoPort": true
     }

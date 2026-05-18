@@ -14,19 +14,19 @@ const jbm = JetBrains_Mono({
   display: 'swap',
 });
 
-const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://carvis.health';
+const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://www.carvisvr.com';
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: 'CARVIS — Klinik radyoloji için karar destek platformu',
-    template: '%s — CARVIS',
+    default: 'CARVIS · Klinik radyoloji için karar destek platformu',
+    template: '%s · CARVIS',
   },
   description:
     'CARVIS, beyin, karaciğer ve akciğer için otomatik segmentasyon, üç boyutlu anatomik inceleme ve yapılandırılmış raporlamayı çevrimdışı bir iş istasyonu uygulamasında birleştiren bir araştırma prototipidir.',
   applicationName: 'CARVIS',
   openGraph: {
-    title: 'CARVIS — Klinik radyoloji için karar destek platformu',
+    title: 'CARVIS · Klinik radyoloji için karar destek platformu',
     description:
       'Beyin, karaciğer ve akciğer için segmentasyon, anatomik lokalizasyon ve yapılandırılmış raporlama.',
     type: 'website',

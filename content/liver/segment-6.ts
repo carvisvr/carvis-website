@@ -9,5 +9,5 @@ export default {
     'Metastatik tutulum (özellikle kolorektal kanser kaynaklı) bu segmentte yaygındır.',
     'Hepatoselüler karsinom: posterior yerleşim cerrahi planlamayı etkileyebilir.',
   ],
-  reference: 'Couinaud sınıflaması — segment VI.',
+  reference: 'Couinaud sınıflaması : segment VI.',
 };

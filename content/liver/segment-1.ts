@@ -13,5 +13,5 @@ export default {
     'Budd-Chiari sendromu: hepatik venöz çıkış obstrüksiyonunda kaudat lob hipertrofisi karakteristiktir.',
     'Kaudat lob kitleleri cerrahi planlamada özel yaklaşımlar gerektirir.',
   ],
-  reference: 'Couinaud sınıflaması — segment I.',
+  reference: 'Couinaud sınıflaması : segment I.',
 };

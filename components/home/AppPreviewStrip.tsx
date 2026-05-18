@@ -11,7 +11,7 @@ const previews = [
   },
   {
     src: '/screenshots/brain-mesh.png',
-    label: '3D Mesh Modu',
+    label: '3B Mesh Modu',
     sub: 'PBR + Glow shader',
     href: '/viewer',
     external: false,
@@ -46,7 +46,7 @@ export function AppPreviewStrip() {
             href="/viewer"
             className="font-mono text-[10px] uppercase tracking-widest text-accent hover:opacity-70 transition-opacity"
           >
-            3D Viewer →
+            3B Görüntüleyici →
           </Link>
         </div>
 

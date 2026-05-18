@@ -6,7 +6,7 @@ import { FeatureCard } from '@/components/ui/FeatureCard';
 import { Quote } from '@/components/ui/Quote';
 
 export const metadata: Metadata = {
-  title: 'Platform — Genel bakış',
+  title: 'Platform: Genel bakış',
   description:
     'CARVIS platformunun bileşenleri: segmentasyon, anatomik lokalizasyon, bağlam-kilitli soru-cevap ve hibrit raporlama.',
 };
@@ -31,7 +31,7 @@ const features = [
     meta: 'Reject · Hedge · Guardrail',
   },
   {
-    title: 'patient_context — paylaşılan veri',
+    title: 'patient_context: paylaşılan veri',
     body:
       'Bağlam yükleme aşamasında oluşturulan patient_context yapısı (Hasta ID, yaş, cinsiyet, tarama tarihi, modalite) tüm bileşenler tarafından okunur/yazılır. Tek vaka boyunca segmentasyon, atlas eşleme ve Q&A bileşenleri aynı veriyi görür.',
     meta: 'Tek vaka · Tek bağlam',
@@ -51,7 +51,7 @@ const features = [
   {
     title: 'Unity XR Görüntüleyici',
     body:
-      'Akışın çıktısı VR/AR modlarında üç boyutlu olarak incelenebilir. Tümör maskesi, anatomik referans katmanı ve metrik etiketleri sahnede birlikte sunulur; eğitim ve hekimler-arası tartışma için tasarlanmıştır.',
+      'Akışın çıktısı VR/AR modlarında üç boyutlu olarak incelenebilir. Tümör maskesi, anatomik referans katmanı ve metrik etiketleri sahnede birlikte sunulur; eğitim ve hekimler arası tartışma için tasarlanmıştır.',
     meta: 'Unity · VR/AR',
   },
   {

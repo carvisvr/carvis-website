@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import { OrganExplorer } from '@/components/organ-viewer/OrganExplorer';
 
 export const metadata: Metadata = {
-  title: 'Akciğer modülü — Lob bazlı değerlendirme',
+  title: 'Akciğer modülü: Lob bazlı değerlendirme',
   description:
     'Toraks BT üzerinde pulmoner nodül ve kitle segmentasyonu, lob bazlı lokalizasyon ve hacim ölçümleri.',
 };
@@ -27,7 +27,6 @@ export default function LungPage() {
           Fleischner kılavuzlarına göre klinik yorum klinisyene bırakılır; sistem bu kılavuzları otomatik olarak
           uygulamaz.
         </p>
-        <p className="mt-3">Bu prototip araştırma ve eğitim amaçlıdır; bağımsız bir tanı aracı değildir.</p>
       </div>
     </div>
   );

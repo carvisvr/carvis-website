@@ -15,5 +15,5 @@ export default {
     'Gliom: temporal yerleşim Wernicke alanına yakınlığı nedeniyle dil fonksiyonu açısından kritik olabilir.',
     'Herpes ensefaliti: medial temporal lobda asimetrik tutulum klasik bulgu olarak kabul edilir.',
   ],
-  reference: 'Harvard-Oxford kortikal atlas — superior/middle/inferior temporal gyrus, temporal pole.',
+  reference: 'Harvard-Oxford kortikal atlas : superior/middle/inferior temporal gyrus, temporal pole.',
 };

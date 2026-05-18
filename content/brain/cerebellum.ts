@@ -16,5 +16,5 @@ export default {
     'Serebellar enfarkt: posterior inferior serebellar arter sulama alanı sık tutulan bölgedir.',
     'Metastaz: yetişkinde posterior fossa kitlesinin en sık nedenleri arasındadır.',
   ],
-  reference: 'Cerebellar atlas (SUIT) ve Harvard-Oxford subkortikal etiket — cerebellum.',
+  reference: 'Cerebellar atlas (SUIT) ve Harvard-Oxford subkortikal etiket : cerebellum.',
 };

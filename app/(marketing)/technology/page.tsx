@@ -6,7 +6,7 @@ import { FeatureCard } from '@/components/ui/FeatureCard';
 import { Quote } from '@/components/ui/Quote';
 
 export const metadata: Metadata = {
-  title: 'Teknoloji — Mimari ve bileşenler',
+  title: 'Teknoloji: Mimari ve bileşenler',
   description:
     'Segmentasyon, anatomik lokalizasyon, bağlam-kilitli soru-cevap, hibrit raporlama ve Unity XR görüntüleyici dahil tüm CARVIS mimarisinin teknik açıklaması.',
 };
@@ -35,12 +35,12 @@ const segDetails = [
     body:
       'Beyin için lezyon merkezi, hasta hacminin MNI152 uzayına SimpleITK rigid + affine + histogram-matching ile kayıt edilmesinin ardından Harvard-Oxford kortikal ve subkortikal atlas etiketlerine eşlenir. Hemisfer, lob ve derinlik bilgisi raporda birlikte sunulur.',
     sub:
-      'Karaciğer için Couinaud sınıflaması — IVC, falsiform ligament, sol/orta/sağ hepatik ven ve safra kesesi fossası gibi anatomik anchor noktalarına dayanan centroid-temelli bir heuristik ile uygulanır. Akciğer için lob bazlı haritalama kullanılır.',
+      'Karaciğer için Couinaud sınıflaması; IVC, falsiform ligament, sol/orta/sağ hepatik ven ve safra kesesi fossası gibi anatomik anchor noktalarına dayanan centroid-temelli bir heuristik ile uygulanır. Akciğer için lob bazlı haritalama kullanılır.',
     closing:
       'Atlas güveni düşük olduğunda akış "soften wording" dalına girer: rapor dilinde hedge ifadeleri ("yaklaşık", "lokalizasyon belirsizdir") otomatik olarak uygulanır.',
   },
   {
-    title: 'patient_context — Paylaşılan veri deposu',
+    title: 'patient_context: Paylaşılan veri deposu',
     body:
       'Bağlam yükleme aşamasında oluşturulan patient_context yapısı tüm akışın merkezindedir. Hasta ID, yaş, cinsiyet, tarama tarihi ve modalite bilgisi burada toplanır.',
     sub:
@@ -51,7 +51,7 @@ const segDetails = [
   {
     title: 'Bağlam-kilitli soru-cevap',
     body:
-      'CARVIS dil katmanı, klasik açık-uçlu RAG yerine vaka için önceden üretilmiş patient_context tanımı üzerinden çalışır. Model bu bağlamın dışına çıkmaya izin verilmez.',
+      'CARVIS dil katmanı, klasik açık-uçlu RAG yerine vaka için önceden üretilmiş patient_context tanımı üzerinden çalışır. Modelin bu bağlamın dışına çıkmasına izin verilmez.',
     sub:
       'Soru sınıflandırma + bağlam geri-getirme adımı yüksek-risk konuları tespit eder (örn. histopatolojik tanı talebi, tedavi kararı, prognoz hesabı). Bu sorular guardrail dalına yönlendirilir; sistem konuyu açıkça reddedip klinisyene yönlendirir.',
     closing:
@@ -71,7 +71,7 @@ const segDetails = [
     body:
       'Akışın çıktısı Unity XR Viewer aracılığıyla VR/AR modlarında üç boyutlu olarak incelenebilir. Tümör maskesi, anatomik referans katmanı ve metrik etiketleri sahnede birlikte sunulur.',
     sub:
-      'Bu bileşen ana karar akışının üstünde isteğe bağlı bir görselleştirme dalıdır; eğitim ortamlarında ve karmaşık vakaların hekimler-arası tartışmasında kullanılmak üzere tasarlanmıştır.',
+      'Bu bileşen ana karar akışının üstünde isteğe bağlı bir görselleştirme dalıdır; eğitim ortamlarında ve karmaşık vakaların hekimler arası tartışmasında kullanılmak üzere tasarlanmıştır.',
     closing:
       'Unity XR sahnesi, raporun yanında kanıt katmanı olarak işlev görür. Web tanıtım sitesinde gördüğünüz Three.js tabanlı atlas, masaüstü uygulamadaki XR görüntüleyicinin tarayıcı eşdeğeridir.',
   },
@@ -83,7 +83,7 @@ export default function TechnologyPage() {
       <section className="container-prose section">
         <SectionHeader
           eyebrow="Teknoloji"
-          title="Görüntüden rapora altı katman + paralel Q&A boru hattı"
+          title="Görüntüden rapora yedi katmanlı akış ve paralel Q&A hattı"
           lead="CARVIS, her katmanı ayrıştırılabilir biçimde tasarlanmış bir karar destek prototipidir. Aşağıdaki yığın şeması klinik veri akışının soldan sağa hangi bileşenlerden geçtiğini özetler; tam sistem mimarisi ise bunun ardından, karar dalları ve Unity XR dahil olmak üzere ayrıntılandırılır."
         />
 
@@ -112,7 +112,7 @@ export default function TechnologyPage() {
           index="02"
           eyebrow="Tam sistem akışı"
           title="Karar dalları, paylaşılan bağlam, XR çıktı"
-          lead="Ana boru hattı ve paralel Q&A boru hattı, patient_context yapısı üzerinden birbirine bağlanır. Karar düğümleri (maske geçerlilik, atlas güveni, yüksek-risk soru) akışın hangi dala saplandığını belirler."
+          lead="Ana boru hattı ile paralel Q&A hattı, patient_context yapısı üzerinden birbirine bağlanır. Karar düğümleri (maske geçerlilik, atlas güveni, yüksek-risk soru) akışın hangi dala saplandığını belirler."
         />
         <FullSystemDiagram />
       </section>
@@ -150,10 +150,10 @@ export default function TechnologyPage() {
       </section>
 
       <section className="container-prose section border-t hairline">
-        <Quote cite="CARVIS — Karar dalları prensibi">
+        <Quote cite="CARVIS · Karar dalları prensibi">
           Sistem, kötü maskenin üzerinden iç-tutarlı görünen yanıltıcı bir rapor üretmek yerine
           akışı erken sonlandırır. Atlas güveni düşükse dilini yumuşatır. Yüksek-risk bir soru
-          için yanıt üretmeyi reddeder. Karar dalları, sistemin güvenliğinin kalbi.
+          için yanıt üretmeyi reddeder. Karar dalları, sistemin güvenliğinin kalbidir.
         </Quote>
       </section>
     </>

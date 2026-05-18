@@ -14,5 +14,5 @@ export default {
     'Alzheimer hastalığı: erken evrede hipokampal atrofi karakteristiktir.',
     'Herpes ensefaliti: medial temporal lob ile birlikte hipokampus tutulumu klasik bulgudur.',
   ],
-  reference: 'Harvard-Oxford subkortikal atlas — hippocampus (left/right).',
+  reference: 'Harvard-Oxford subkortikal atlas : hippocampus (left/right).',
 };

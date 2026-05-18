@@ -12,7 +12,7 @@ export default {
   pathologies: [
     'Lakuner enfarkt: küçük perforan arterler kaynaklı, sık görülen vasküler patoloji.',
     'Hemoraji: hipertansif intraserebral kanamanın klasik yerleşimlerinden biri.',
-    'Wilson hastalığı, Huntington gibi nörodejeneratif süreçler bazal ganglion bulgularıyla seyredebilir.',
+    'Wilson hastalığı ve Huntington hastalığı gibi nörodejeneratif süreçler bazal ganglion bulgularıyla seyredebilir.',
   ],
-  reference: 'Harvard-Oxford subkortikal atlas — caudate, putamen, pallidum.',
+  reference: 'Harvard-Oxford subkortikal atlas : caudate, putamen, pallidum.',
 };

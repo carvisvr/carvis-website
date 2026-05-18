@@ -13,7 +13,7 @@ export default {
   pathologies: [
     'Posterior serebral arter enfarktı: homonim hemianopsi ile klinik korelasyon kurulur.',
     'Metastaz: oksipital yerleşim baş ağrısı ve görme alanı defisiti ile sunulabilir.',
-    'PRES (posterior reversible encephalopathy syndrome): bilateral oksipital ödem klasik dağılım.',
+    'PRES (posterior reversible encephalopathy syndrome): bilateral oksipital ödem klasik dağılımdır.',
   ],
-  reference: 'Harvard-Oxford kortikal atlas — occipital pole, lingual gyrus, cuneal cortex.',
+  reference: 'Harvard-Oxford kortikal atlas : occipital pole, lingual gyrus, cuneal cortex.',
 };

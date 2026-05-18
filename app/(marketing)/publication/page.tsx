@@ -50,7 +50,7 @@ export default function PublicationPage() {
 
       <div className="grid lg:grid-cols-3 gap-8 max-w-5xl">
 
-        {/* Left — main content */}
+        {/* Left: main content */}
         <div className="lg:col-span-2 space-y-8">
 
           {/* About */}
@@ -89,7 +89,7 @@ export default function PublicationPage() {
 
         </div>
 
-        {/* Right — sidebar */}
+        {/* Right: sidebar */}
         <div className="space-y-6">
 
           {/* Authors */}

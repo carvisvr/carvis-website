@@ -49,7 +49,7 @@ export function HeroAmbient() {
       canvas!.style.height = h + 'px';
       ctx!.setTransform(dpr, 0, 0, dpr, 0, 0);
 
-      // Density scales with area but capped — keeps perf solid on big screens
+      // Density scales with area but capped; keeps perf solid on big screens
       const count = Math.max(28, Math.min(72, Math.floor((w * h) / 16000)));
       particles = new Array(count).fill(0).map(() => ({
         x: Math.random() * w,
@@ -74,7 +74,7 @@ export function HeroAmbient() {
         if (p.y > h + 10) p.y = -10;
       }
 
-      // Connection lines (sparse — only pairs under threshold)
+      // Connection lines (sparse; only pairs under threshold)
       const linkDist = Math.min(140, Math.max(80, w / 10));
       const linkDist2 = linkDist * linkDist;
       ctx!.lineWidth = 1;
@@ -96,7 +96,7 @@ export function HeroAmbient() {
         }
       }
 
-      // Particles themselves — gentle pulse via sin(phase)
+      // Particles themselves: gentle pulse via sin(phase)
       for (const p of particles) {
         const pulse = 0.55 + 0.45 * Math.sin(t * 0.0008 + p.phase);
         ctx!.fillStyle = `rgba(${accent}, ${0.22 + 0.35 * pulse})`;

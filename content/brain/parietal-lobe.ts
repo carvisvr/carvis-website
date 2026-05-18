@@ -15,5 +15,5 @@ export default {
     'Metastaz: parietal lokalizasyon yaygındır, çevresel ödem fonksiyonel etkiyi belirleyebilir.',
     'İskemik enfarkt: orta serebral arter veya posterior serebral arter dağılım alanlarına göre değerlendirilir.',
   ],
-  reference: 'Harvard-Oxford kortikal atlas — postcentral gyrus, superior parietal lobule, angular gyrus.',
+  reference: 'Harvard-Oxford kortikal atlas : postcentral gyrus, superior parietal lobule, angular gyrus.',
 };

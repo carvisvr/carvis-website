@@ -9,5 +9,5 @@ export default {
     'Primer akciğer kanseri: sol üst lob yaygın yerleşim alanıdır.',
     'Lingular pnömoni: sol kalp sınırını silmesiyle radyolojik olarak fark edilir.',
   ],
-  reference: 'Akciğer lob anatomisi — sol üst lob (LUL).',
+  reference: 'Akciğer lob anatomisi : sol üst lob (LUL).',
 };

@@ -11,9 +11,9 @@ export default {
   carvis:
     'Beyin sapı tutulumu, lezyonun küçük boyutta dahi yüksek klinik öneme sahip olabileceği bir yerleşimdir; raporda lezyonun mezensefalon, pons veya medulla bileşenine yerleşimi nitelendirilir.',
   pathologies: [
-    'Diffüz internal pontin gliom (DIPG): pediatrik beyin sapı tümörlerinin en kötü prognozlu örneği.',
+    'Diffüz intrensek pontin gliom (DIPG): pediatrik beyin sapı tümörlerinin en kötü prognozlu örneği.',
     'İskemik enfarkt: bazilar arter dağılım alanı, küçük lezyonlarla bile ağır klinik tablo oluşturabilir.',
-    'Demyelinizan lezyon: multipl skleroz beyin sapı tutulumu önemli bir alt kümedir.',
+    'Demyelinizan lezyon: multipl sklerozda beyin sapı tutulumu önemli bir alt kümedir.',
   ],
-  reference: 'Harvard-Oxford subkortikal atlas — brainstem.',
+  reference: 'Harvard-Oxford subkortikal atlas : brainstem.',
 };

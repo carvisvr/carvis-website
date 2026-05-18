@@ -10,5 +10,5 @@ export default {
     'Aktif tüberküloz: tipik üst lob posterior segment yerleşimi gösterebilir.',
     'Metastatik nodüller: dağılım analizi için lob düzeyi önemlidir.',
   ],
-  reference: 'Akciğer lob anatomisi — sağ üst lob (RUL).',
+  reference: 'Akciğer lob anatomisi : sağ üst lob (RUL).',
 };

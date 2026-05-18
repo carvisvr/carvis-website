@@ -63,7 +63,7 @@ export function Quest3Scrollytell() {
         glowRef.current.style.opacity = String(0.25 + Math.sin(p * Math.PI) * 0.55);
       }
 
-      // Text panels — opacity windows
+      // Text panels: opacity windows
       const fadeWindow = (start: number, end: number) => {
         const enter = (p - start) / (0.12);
         const exit = (end - p) / (0.12);
@@ -156,7 +156,7 @@ export function Quest3Scrollytell() {
           />
         </div>
 
-        {/* Text panels — absolutely positioned over sticky viewport */}
+        {/* Text panels: absolutely positioned over sticky viewport */}
         <div
           ref={panelARef}
           className="absolute left-6 md:left-16 top-1/4 max-w-xs md:max-w-sm"
@@ -178,8 +178,8 @@ export function Quest3Scrollytell() {
           <div className="eyebrow mb-3 justify-end">Akış</div>
           <h3 className="h-sub mb-2">Tek vakada üç katman</h3>
           <p className="prose-body">
-            Tümör maskesi, anatomik referans ve metrik etiketleri sahnede birlikte sunulur.
-            Başınızı çevirerek lezyonu kortikal yapılarla mukayese edebilirsiniz.
+            Tümör maskesi, anatomik referans ve ölçüm etiketleri aynı sahnede bir arada sunulur.
+            Başınızı çevirerek lezyonu kortikal yapılarla karşılaştırabilirsiniz.
           </p>
         </div>
 
@@ -188,10 +188,11 @@ export function Quest3Scrollytell() {
           className="absolute left-1/2 -translate-x-1/2 bottom-12 md:bottom-20 max-w-md text-center px-6"
           style={{ opacity: 0, willChange: 'transform, opacity' }}
         >
-          <div className="eyebrow mb-3 no-mark justify-center">Eğitim · Hekimler-arası tartışma</div>
+          <div className="eyebrow mb-3 no-mark justify-center">Eğitim · Hekimler arası tartışma</div>
           <p className="prose-body">
-            Modül, klinik kararın yerine geçmek için değil; eğitim ve hekimler-arası tartışma
-            sürecinde anatomik kavrayışı desteklemek için tasarlanmıştır.
+            Modül, klinik kararın yerine geçmek için değil; hekimin değerlendirme sürecini
+            desteklemek, anatomik kavrayışı pekiştirmek ve hekimler arası tartışmaya zemin
+            hazırlamak için tasarlanmıştır.
           </p>
         </div>
       </div>

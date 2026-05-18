@@ -8,7 +8,7 @@ const organs = [
     sub: 'BraTS 2020 protokolü · MR',
     summary:
       'Çoklu-modaliteli MR (FLAIR, T1, T1ce, T2) üzerinde gliom segmentasyonu; Harvard-Oxford atlas üzerinde lezyon lokalizasyonu ve hemisfer-lob-derinlik raporlaması.',
-    points: ['10 anatomik bölge', 'MNI152 kayıt', 'BraTS protokol uyumu'],
+    points: ['12 anatomik bölge', 'MNI152 kayıt', 'BraTS protokol uyumu'],
     foot: 'BraTS 2020',
     index: '01',
   },

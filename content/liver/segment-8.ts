@@ -9,5 +9,5 @@ export default {
     'Hepatoselüler karsinom: sıklıkla bu segmentte tespit edilen lezyonlardan biridir.',
     'Metastatik tutulum: kolorektal kanser kaynaklı metastazların yaygın yerleşim alanlarından.',
   ],
-  reference: 'Couinaud sınıflaması — segment VIII.',
+  reference: 'Couinaud sınıflaması : segment VIII.',
 };

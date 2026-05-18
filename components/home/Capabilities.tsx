@@ -4,7 +4,7 @@ const items = [
   {
     title: 'Çevrimdışı çalışma',
     body:
-      'Tüm bileşenler — segmentasyon, atlas eşleme, dil modeli — klinik iş istasyonunda yerel olarak yürütülür. Bulut bağlantısı veya dış API çağrısı gerekmez.',
+      'Tüm bileşenler (segmentasyon, atlas eşleme, dil modeli) klinik iş istasyonunda yerel olarak yürütülür. Bulut bağlantısı veya dış API çağrısı gerekmez.',
     meta: 'Electron · Yerel',
   },
   {
@@ -28,7 +28,7 @@ const items = [
   {
     title: 'Sayısal bulgu çıkarımı',
     body:
-      'Lezyon çapı, hacim, anatomik dağılım ve kompozisyon türetilmiş alt-bölge oranları segmentasyon maskelerinden otomatik hesaplanır.',
+      'Lezyon çapı, hacim, anatomik dağılım ve kompozisyon (türetilmiş alt-bölge oranları) segmentasyon maskelerinden otomatik hesaplanır.',
     meta: 'Volüm · Çap · HD',
   },
   {

@@ -7,7 +7,7 @@ export default {
     'Segment V atanmasında safra kesesi fossası referans olarak değerlendirilir; portal ven seviyesi süperior-inferior ayrımı için kullanılır.',
   pathologies: [
     'Hepatoselüler karsinom: siroz zemininde sık.',
-    'Safra kesesi malignitesi yataklı uzanım segment V tutulumu açısından değerlendirilir.',
+    'Safra kesesi malignitelerinin yatak uzanımı segment V tutulumu açısından değerlendirilir.',
   ],
-  reference: 'Couinaud sınıflaması — segment V.',
+  reference: 'Couinaud sınıflaması : segment V.',
 };

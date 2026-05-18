@@ -16,5 +16,5 @@ export default {
     'Metastatik lezyon: çoğunlukla gri-beyaz cevher bileşkesinde, halkasal kontrastlanma görülebilir.',
     'İnfarkt: damar sulama alanına uygun, akut süreçte difüzyon kısıtlaması beklenir.',
   ],
-  reference: 'Harvard-Oxford kortikal atlas — frontal pole, superior/middle/inferior frontal gyrus etiketleri.',
+  reference: 'Harvard-Oxford kortikal atlas : frontal pole, superior/middle/inferior frontal gyrus etiketleri.',
 };

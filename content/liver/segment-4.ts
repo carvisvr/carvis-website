@@ -12,5 +12,5 @@ export default {
     'Hilar yerleşimli kolanjiyokarsinom segment IV uzanımıyla değerlendirilebilir.',
     'Safra kesesi yataklı kitleler segment IVb uzanımı açısından incelenir.',
   ],
-  reference: 'Couinaud sınıflaması — segment IVa, IVb.',
+  reference: 'Couinaud sınıflaması : segment IVa, IVb.',
 };

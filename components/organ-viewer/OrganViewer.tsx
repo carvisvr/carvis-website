@@ -328,7 +328,7 @@ function CameraRig({
     if (reduced) return;
     if (!animating.current) return;
     if (interactingRef.current) {
-      // User took over — release control immediately.
+      // User took over; release control immediately.
       animating.current = false;
       return;
     }
@@ -407,7 +407,7 @@ export function OrganViewer({ organ, selected, hovered, onHover, onSelect, reset
   const [userInteracted, setUserInteracted] = useState(false);
   const { canvasBg, accent } = useThemedTokens();
 
-  // Region click counts as "user interacted" too — stop autoRotate after click.
+  // Region click counts as "user interacted" too; stop autoRotate after click.
   useEffect(() => {
     if (selected !== null && !userInteracted) setUserInteracted(true);
   }, [selected, userInteracted]);

@@ -13,5 +13,5 @@ export default {
     'İnsular gliom: tipik olarak düşük dereceli gliomların sık yerleştiği bölge.',
     'İskemik enfarkt: orta serebral arter sulama alanı.',
   ],
-  reference: 'Harvard-Oxford kortikal atlas — insular cortex.',
+  reference: 'Harvard-Oxford kortikal atlas : insular cortex.',
 };

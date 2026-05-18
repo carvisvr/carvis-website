@@ -134,7 +134,7 @@ function BrainScene({
     return () => { gl.localClippingEnabled = false; };
   }, [gl]);
 
-  // Stable clip plane — update constant on every clipX change
+  // Stable clip plane: update constant on every clipX change
   const clipPlane = useMemo(() => new THREE.Plane(new THREE.Vector3(-1, 0, 0), clipX), []);
   useEffect(() => { clipPlane.constant = clipX; }, [clipX, clipPlane]);
 
@@ -150,7 +150,7 @@ function BrainScene({
 
   return (
     <>
-      {/* Lighting — matches the CARVIS app */}
+      {/* Lighting: matches the CARVIS app */}
       <hemisphereLight args={[0xc0d0e8, 0x180808, 0.30]} />
       <directionalLight position={[2, 2.5, 2]}    intensity={1.20} color="#fff6e8" />
       <directionalLight position={[-2, -0.3, 1]}  intensity={0.35} color="#7ab0e0" />

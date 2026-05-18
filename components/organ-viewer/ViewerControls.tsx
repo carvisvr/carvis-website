@@ -36,8 +36,8 @@ export function ViewerControls({ onReset }: Props) {
             <span className="text-fg">döndür</span>
           </div>
           <div className="flex justify-between gap-3">
-            <span>Tekerlek / sıkıştır</span>
-            <span className="text-fg">zoom</span>
+            <span>Tekerlek / kıstır</span>
+            <span className="text-fg">yakınlaştır</span>
           </div>
           <div className="flex justify-between gap-3">
             <span>Sağ tık + sürükle</span>

@@ -31,22 +31,21 @@ export default function HomePage() {
             </div>
             <div className="lg:col-span-7 prose-body" data-reveal="fade">
               <p>
-                Klinik radyolojide karar verme süreci üç ayrı düzlemde sürer: ham hacim verisinin
-                inspeksiyonu, anatomik referans ile mukayese ve bulgunun yapılandırılmış bir rapora
-                aktarılması. Pratikte bu üç düzlem genellikle ayrı yazılımlarda — viewer'da kesit,
-                el ile ölçüm aracında çap, ayrı bir editörde rapor metni — birbirinden kopuk olarak
-                ele alınır.
+                Klinik radyolojide karar verme süreci üç ayrı düzlemde ilerler: ham hacim verisinin
+                incelenmesi, anatomik referansla karşılaştırma ve bulgunun yapılandırılmış bir rapora
+                aktarılması. Pratikte bu üç düzlem genellikle birbirinden kopuk yazılımlarda yürütülür:
+                kesit viewer'da; çap, elle ölçüm aracında; rapor metni ayrı bir editörde.
               </p>
               <p>
                 CARVIS, üç düzlemi tek bir çevrimdışı iş istasyonu uygulamasında birleştirir. Otomatik
-                segmentasyon sayısal bulguları üretir; atlas eşleme anatomik konumu sağlar; bağlam-kilitli
-                bir dil modeli sayısal bulgu setini denetlenebilir bir anlatıma dönüştürür. Akışın çıktısı
-                radyolog onayı için hazır bir rapor taslağıdır.
+                segmentasyon sayısal bulguları üretir; atlas eşleme anatomik konumu sağlar; bağlama
+                kilitlenmiş bir dil modeli, sayısal bulgu kümesini denetlenebilir bir anlatıma dönüştürür.
+                Akışın çıktısı, radyolog onayı için hazır bir rapor taslağıdır.
               </p>
               <p>
-                Sistem bir tanı motoru değildir. Önerdiği şey yeni bir tanı yöntemi değil; klinisyenin
-                halihazırda kullandığı kararı destekleyen unsurları — segmentasyon, lokalizasyon, ölçüm
-                ve dil — denetlenebilir, çevrimdışı ve uçtan uca tek bir akış içinde toplamaktır.
+                Sistem bir tanı motoru değildir; yeni bir tanı yöntemi önermez. Yaptığı şey, klinisyenin
+                zaten kullandığı karar destek unsurlarını (segmentasyon, lokalizasyon, ölçüm ve dil)
+                denetlenebilir, çevrimdışı ve uçtan uca tek bir akışta birleştirmektir.
               </p>
             </div>
           </div>
@@ -60,13 +59,13 @@ export default function HomePage() {
             index="02"
             eyebrow="Kapsam"
             title="Üç organ alanı, ortak bir akış"
-            lead="Her organ alanı için ayrı bir segmentasyon modeli, ayrı bir anatomik referans şeması ve organ-spesifik bir rapor şablonu tanımlıdır. Klinisyen tek bir uygulama içinde üç farklı vaka tipini sırayla inceler."
+            lead="Her organ alanı için ayrı bir segmentasyon modeli, ayrı bir anatomik referans şeması ve organa özgü bir rapor şablonu tanımlanmıştır. Klinisyen, üç farklı vaka tipini tek bir uygulamada sırayla inceler."
           />
 
           <StatCallout
             stats={[
               { value: '3', label: 'Organ alanı', detail: 'Beyin · Karaciğer · Akciğer' },
-              { value: '23', label: 'Anatomik referans', detail: '10 + 8 + 5 bölge / segment / lob' },
+              { value: '25', label: 'Anatomik referans', detail: '12 + 8 + 5 bölge / segment / lob' },
               { value: '3', label: 'Karar dalı', detail: 'Reject · Hedge · Guardrail' },
               { value: '0', label: 'Bulut bağlantısı', detail: 'Tamamen yerel inference' },
             ]}
@@ -78,7 +77,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* APP IN ACTION — Screenshot showcase */}
+      {/* APP IN ACTION: Screenshot showcase */}
       <section className="section border-b hairline">
         <div className="container-prose">
           <div className="grid lg:grid-cols-12 gap-10 lg:gap-16 mb-12">
@@ -87,10 +86,10 @@ export default function HomePage() {
                 index="03"
                 eyebrow="Uygulama"
                 title="Platformu çalışırken görün"
-                lead="Dilim görüntüleyici, klinik Q&A motoru, 3D mesh ve hacim render — dört mod, tek çevrimdışı uygulama."
+                lead="Dilim görüntüleyici, klinik soru-cevap motoru, 3B mesh ve hacim render: dört mod, tek çevrimdışı uygulama."
               />
               <LinkButton href="/viewer" variant="ghost">
-                3D görüntüleyiciyi inceleyin
+                3B görüntüleyiciyi inceleyin
               </LinkButton>
             </div>
             <div className="lg:col-span-8">
@@ -106,8 +105,8 @@ export default function HomePage() {
           <SectionHeader
             index="04"
             eyebrow="Akış"
-            title="Görüntüden raporlanmış vakaya beş katman"
-            lead="Veri uçtan uca tek bir uygulama içinde işlenir; her katmanın çıktısı bir sonraki katmanın yapılandırılmış girdisidir."
+            title="Görüntüden raporlanmış vakaya altı katmanlı akış"
+            lead="Veri, uçtan uca tek bir uygulamada işlenir; her katmanın çıktısı sonraki katmanın yapılandırılmış girdisidir."
           />
           <WorkflowSteps />
         </div>
@@ -133,7 +132,7 @@ export default function HomePage() {
                 index="05"
                 eyebrow="Mimari"
                 title="Dört katman, tek veri akışı"
-                lead="Segmentasyon, lokalizasyon, klinik soru-cevap ve raporlama bileşenleri birbirine veri akışıyla bağlanır. Dil katmanı, deterministik çıktıların üstünde sınırlı bir rol üstlenir."
+                lead="Segmentasyon, lokalizasyon, klinik soru-cevap ve raporlama bileşenleri veri akışıyla birbirine bağlanır. Dil katmanı, deterministik çıktıların üzerinde sınırlı bir rol üstlenir."
               />
               <LinkButton href="/technology" variant="ghost">
                 Teknik detay
@@ -189,8 +188,9 @@ export default function HomePage() {
             </h2>
             <div className="prose-body">
               <p>
-                Beyin modülü BraTS 2020 doğrulama kümesi üzerinde değerlendirildi; akciğer için Medical
-                Segmentation Decathlon Task06 (MSD Lung) veri kümesi kullanıldı.
+                Beyin modülü BraTS 2020 doğrulama kümesi üzerinde değerlendirildi; karaciğer için
+                önceden eğitilmiş abdominal BT modeli, akciğer için Medical Segmentation Decathlon
+                Task06 (MSD Lung) veri kümesi kullanıldı.
               </p>
               <p>
                 Değerlendirme yalnızca segmentasyon kalitesini değil, sistemin iç tutarlılığını da
@@ -215,7 +215,7 @@ export default function HomePage() {
             <div className="lg:col-span-7" data-reveal="fade">
               <div className="eyebrow mb-4">Sınırlılık</div>
               <h2 className="h-section mb-5 text-balance">
-                Araştırma ve eğitim amaçlı bir karar destek prototipidir
+                Araştırma ve eğitim amaçlı karar destek prototipi
               </h2>
               <p className="prose-body">
                 CARVIS bağımsız bir tanı aracı değildir. Üretilen segmentasyonlar, lokalizasyonlar ve

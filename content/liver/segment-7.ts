@@ -8,5 +8,5 @@ export default {
   pathologies: [
     'Hepatoselüler karsinom ve metastatik lezyonlar bu segmentte de görülür.',
   ],
-  reference: 'Couinaud sınıflaması — segment VII.',
+  reference: 'Couinaud sınıflaması : segment VII.',
 };

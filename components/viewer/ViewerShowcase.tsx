@@ -15,7 +15,7 @@ const organs: { id: Organ; label: string; color: string }[] = [
 
 const modes: { id: Mode; label: string; badge: string }[] = [
   { id: 'slices', label: '2D Dilimler',   badge: 'Axial · Coronal · Sagittal' },
-  { id: 'mesh',   label: '3D Mesh',       badge: 'PBR + Glow'                 },
+  { id: 'mesh',   label: '3B Mesh',       badge: 'PBR + Glow'                 },
   { id: 'volume', label: 'Volume Render', badge: 'Transfer Fonksiyon'         },
 ];
 
@@ -46,7 +46,7 @@ const screenshots: Record<Organ, Record<Mode, { src: string; caption: string }>>
     mesh: {
       src: '/screenshots/liver-mesh.png',
       caption:
-        'Karaciğer: parankima ve tümör lezyonları 3D mesh olarak sunuldu. Her etiket bağımsız opaklık kaydırıcısıyla kontrol edilir; Couinaud segmentasyonu referans katman olarak gösterilebilir.',
+        'Karaciğer: parankima ve tümör lezyonları 3B mesh olarak sunuldu. Her etiket bağımsız opaklık kaydırıcısıyla kontrol edilir; Couinaud segmentasyonu referans katman olarak gösterilebilir.',
     },
     volume: {
       src: '/screenshots/liver-volume.png',
@@ -63,12 +63,12 @@ const screenshots: Record<Organ, Record<Mode, { src: string; caption: string }>>
     mesh: {
       src: '/screenshots/lung-mesh.png',
       caption:
-        'Akciğer: tümör lezyonları 3D mesh olarak sunuldu. Lob sınırları saydam referans katmanı olarak eklenebilir; çoklu lezyon ayrı renklerle ayrıştırılır.',
+        'Akciğer: tümör lezyonları 3B mesh olarak sunuldu. Lob sınırları saydam referans katmanı olarak eklenebilir; çoklu lezyon ayrı renklerle ayrıştırılır.',
     },
     volume: {
       src: '/screenshots/lung-volume.png',
       caption:
-        'Akciğer: toraks BT hacmi akciğer penceresi (WL −600 HU, WW 1500 HU) ile volume rendering modunda. Nodül yoğunluğu izometrik perspektiften değerlendirilebilir.',
+        'Akciğer: toraks BT hacmi akciğer penceresi (WL −600 HU, WW 1500 HU) ile volume rendering modunda. Nodül yoğunluğu ortografik perspektiften değerlendirilebilir.',
     },
   },
 };
@@ -138,7 +138,7 @@ export function ViewerShowcase() {
             <span className={clsx('font-semibold', organData.color)}>{organData.label}</span>
             <span className="text-white/20">|</span>
             <span>{modeData.label}</span>
-            <span className="text-white/20">—</span>
+            <span className="text-white/20">·</span>
             <span>{modeData.badge}</span>
           </div>
           <div className="flex items-center gap-2 font-mono text-[10px] text-white/30">
@@ -152,7 +152,7 @@ export function ViewerShowcase() {
           <Image
             key={`${organ}-${mode}`}
             src={current.src}
-            alt={`${organData.label} — ${modeData.label}`}
+            alt={`${organData.label}: ${modeData.label}`}
             fill
             className="object-cover object-top"
             sizes="(max-width: 768px) 100vw, 1200px"
@@ -181,7 +181,6 @@ export function ViewerShowcase() {
             nnU-Net ·{' '}
             {organ === 'brain' ? 'BraTS 2020' : organ === 'liver' ? 'Task003_Liver' : 'MSD Task06'} · CARVIS v0.1
           </span>
-          <span className="font-mono text-[11px] text-white/20">Araştırma & Eğitim prototipi</span>
         </div>
       </div>
 

@@ -49,7 +49,7 @@ export async function POST(req: Request) {
       body: JSON.stringify({
         from: 'CARVIS <onboarding@resend.dev>',
         to: [to],
-        subject: `İletişim — ${parsed.data.org} / ${parsed.data.name}`,
+        subject: `İletişim · ${parsed.data.org} / ${parsed.data.name}`,
         reply_to: parsed.data.email,
         text: `Ad: ${parsed.data.name}\nKurum: ${parsed.data.org}\nE-posta: ${parsed.data.email}\n\n${parsed.data.message}`,
       }),

@@ -7,7 +7,7 @@ export function Footer() {
         <div className="md:col-span-2">
           <div className="font-mono mb-3">CARVIS</div>
           <p className="text-muted max-w-prose2">
-            Klinik radyoloji için entegre bir yapay zekâ karar destek prototipi. Araştırma ve eğitim amaçlıdır;
+            Klinik radyoloji için entegre bir yapay zekâ karar destek prototipidir. Araştırma ve eğitim amaçlıdır;
             bağımsız bir tanı aracı değildir.
           </p>
         </div>
@@ -19,6 +19,8 @@ export function Footer() {
             <li><Link className="hover:text-fg" href="/brain">Beyin</Link></li>
             <li><Link className="hover:text-fg" href="/liver">Karaciğer</Link></li>
             <li><Link className="hover:text-fg" href="/lung">Akciğer</Link></li>
+            <li><Link className="hover:text-fg" href="/viewer">3B Görüntüleyici</Link></li>
+            <li><Link className="hover:text-fg" href="/immersive-vr">Sanal Gerçeklik Ortamı</Link></li>
           </ul>
         </div>
 
@@ -27,6 +29,7 @@ export function Footer() {
           <ul className="space-y-2 text-muted">
             <li><Link className="hover:text-fg" href="/technology">Teknoloji</Link></li>
             <li><Link className="hover:text-fg" href="/results">Sonuçlar</Link></li>
+            <li><Link className="hover:text-fg" href="/publication">Makale</Link></li>
             <li><Link className="hover:text-fg" href="/team">Ekip</Link></li>
             <li><Link className="hover:text-fg" href="/contact">İletişim</Link></li>
           </ul>
@@ -36,7 +39,6 @@ export function Footer() {
       <div className="border-t hairline">
         <div className="container-prose py-6 flex flex-col md:flex-row items-start md:items-center justify-between gap-2 text-[12px] text-muted">
           <div>© {new Date().getFullYear()} CARVIS. Tüm hakları saklıdır.</div>
-          <div className="font-mono">Araştırma prototipi — klinik tanı aracı değildir.</div>
         </div>
       </div>
     </footer>

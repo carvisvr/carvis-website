@@ -4,7 +4,7 @@ import { useEffect, useRef } from 'react';
 import { prefersReducedMotion } from '@/lib/motion/useReducedMotion';
 
 /**
- * Full system architecture diagram — mirrors the canonical SVG provided by
+ * Full system architecture diagram, mirrors the canonical SVG provided by
  * the project (multi-organ tumor decision-support pipeline + parallel QA
  * pipeline, with patient_context as a shared data store and Unity XR as a
  * downstream consumer).
@@ -106,7 +106,7 @@ export function FullSystemDiagram() {
         {/* Start (Imaging) */}
         <g>
           <rect className="nend" x="60" y="340" width="170" height="44" rx="22" />
-          <text className="end-text" x="145" y="368" textAnchor="middle">Başlat — Görüntü</text>
+          <text className="end-text" x="145" y="368" textAnchor="middle">Başlat: Görüntü</text>
         </g>
         <line className="edge" x1="145" y1="384" x2="145" y2="418" markerEnd="url(#arr-light)" />
 
@@ -204,7 +204,7 @@ export function FullSystemDiagram() {
         {/* ===== Bottom: QA pipeline ===== */}
         <g>
           <rect className="nend" x="290" y="660" width="170" height="44" rx="22" />
-          <text className="end-text" x="375" y="688" textAnchor="middle">Başlat — Q&amp;A</text>
+          <text className="end-text" x="375" y="688" textAnchor="middle">Başlat: Q&amp;A</text>
         </g>
         <line className="edge" x1="375" y1="704" x2="375" y2="728" markerEnd="url(#arr-light)" />
 
@@ -230,7 +230,7 @@ export function FullSystemDiagram() {
         <g>
           <rect className="nreject" x="970" y="860" width="170" height="60" rx="30" />
           <text className="reject-text" x="1055" y="889" textAnchor="middle">Güvenlik kalkanı</text>
-          <text className="sub" x="1055" y="909" textAnchor="middle">yüksek-risk konuyu sapt.</text>
+          <text className="sub" x="1055" y="909" textAnchor="middle">yüksek-risk konuyu saptar</text>
         </g>
 
         {/* Grounded answer (no path) */}

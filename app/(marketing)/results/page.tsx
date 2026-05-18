@@ -2,15 +2,15 @@ import type { Metadata } from 'next';
 import { SectionHeader } from '@/components/ui/SectionHeader';
 
 export const metadata: Metadata = {
-  title: 'Sonuçlar — Değerlendirme',
+  title: 'Sonuçlar: Değerlendirme',
   description:
     'CARVIS bileşenlerinin değerlendirildiği veri kümeleri, metrikler ve sınırlılıklar.',
 };
 
 const datasets = [
-  { name: 'BraTS 2020 — Doğrulama kümesi', organ: 'Beyin', modality: 'MR (FLAIR, T1, T1ce, T2)', model: 'nnU-Net 3D fullres' },
+  { name: 'BraTS 2020 · Doğrulama kümesi', organ: 'Beyin', modality: 'MR (FLAIR, T1, T1ce, T2)', model: 'nnU-Net 3D fullres' },
   { name: 'Abdominal BT (önceden eğitilmiş model)', organ: 'Karaciğer', modality: 'BT', model: 'nnU-Net' },
-  { name: 'MSD Task06 — Lung', organ: 'Akciğer', modality: 'BT', model: 'nnU-Net' },
+  { name: 'MSD Task06 · Lung', organ: 'Akciğer', modality: 'BT', model: 'nnU-Net' },
 ];
 
 const dimensions = [
@@ -84,14 +84,14 @@ export default function ResultsPage() {
             Değerlendirme dış geçerlilik içermez
           </h2>
           <p className="prose-body mb-4">
-            Bu çalışma sistemin iç tutarlılığını ölçer; klinik koşullarda dış geçerliliği yerel kohortlar üzerinde
-            ayrıca değerlendirilmelidir. Segmentasyon kalitesindeki herhangi bir bozulma, alt katmanlardaki tüm
-            yorumlamaları tutarlı görünmesine rağmen yanıltıcı kılabilir.
+            Bu çalışma sistemin iç tutarlılığını ölçer; sistemin dış geçerliliği yerel kohortlar üzerinde
+            ayrıca değerlendirilmelidir. Segmentasyon kalitesindeki herhangi bir bozulma, alt katmanlardaki
+            tüm yorumlamaları, tutarlı görünmelerine rağmen yanıltıcı kılabilir.
           </p>
           <p className="prose-body">
-            Kütle etkisi ve orta hat kayması gibi türev göstergeler kantitatif biyobelirteç olarak değil heuristik
-            uyarılar olarak rapor edilir. Histopatolojik veya moleküler tanı (örn. IDH/MGMT durumu) sistem
-            kapsamına girmez.
+            Kütle etkisi ve orta hat kayması gibi türev göstergeler kantitatif biyobelirteç olarak değil,
+            heuristik uyarılar olarak rapor edilir. Histopatolojik veya moleküler tanı (örn. IDH/MGMT durumu)
+            sistem kapsamına girmez.
           </p>
         </div>
       </section>

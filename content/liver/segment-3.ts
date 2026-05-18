@@ -11,5 +11,5 @@ export default {
   pathologies: [
     'Hepatoselüler karsinom ve metastatik lezyonlar bu segmentte de yaygın görülür.',
   ],
-  reference: 'Couinaud sınıflaması — segment III.',
+  reference: 'Couinaud sınıflaması : segment III.',
 };

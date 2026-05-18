@@ -8,7 +8,7 @@ interface Step {
 const steps: Step[] = [
   {
     num: '01',
-    title: 'Görüntü kabulü',
+    title: 'Hacim yükleme',
     body:
       'Hasta hacmi NIfTI veya DICOM olarak iş istasyonuna alınır; veri yerel diskten okunur. Bağlam yükleme adımı patient_context yapısını oluşturur.',
     meta: 'NIfTI · DICOM',
@@ -22,7 +22,7 @@ const steps: Step[] = [
   },
   {
     num: '03',
-    title: 'Geçerlilik kontrolü',
+    title: 'Maske doğrulama',
     body:
       'Maske kalite kontrolden geçer. Geçerli değilse akış erken sonlandırılır (reject). Kötü maske üzerinden iç-tutarlı ama yanıltıcı bir rapor üretilmez.',
     meta: 'Reject path',
@@ -38,14 +38,14 @@ const steps: Step[] = [
     num: '05',
     title: 'Hibrit rapor',
     body:
-      'Deterministik şablon sayısal bulguları yerleştirir; Qwen2.5-7B-Instruct yalnızca Clinical Context, Findings ve Impression akışını üretir.',
+      'Deterministik şablon sayısal bulguları yerleştirir; Qwen2.5-7B-Instruct yalnızca Clinical Context, Findings ve Impression bölümlerinin metnini üretir.',
     meta: 'Qwen · llama.cpp',
   },
   {
     num: '06',
     title: 'XR çıktı',
     body:
-      'Rapor + segmentasyon Unity XR Viewer aracılığıyla VR/AR modunda incelenebilir. Eğitim ve hekimler-arası tartışma için isteğe bağlı çıktı.',
+      'Rapor + segmentasyon Unity XR Viewer aracılığıyla VR/AR modunda incelenebilir. Eğitim ve hekimler arası tartışma için isteğe bağlı çıktı.',
     meta: 'Unity · VR/AR',
   },
 ];

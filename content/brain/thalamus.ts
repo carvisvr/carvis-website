@@ -14,5 +14,5 @@ export default {
     'Talamik gliom: pediatrik yaş grubunda öne çıkan bir lokalizasyon.',
     'Hemoraji: hipertansif kanama tipik yerleşimlerinden biridir.',
   ],
-  reference: 'Harvard-Oxford subkortikal atlas — thalamus (left/right).',
+  reference: 'Harvard-Oxford subkortikal atlas : thalamus (left/right).',
 };

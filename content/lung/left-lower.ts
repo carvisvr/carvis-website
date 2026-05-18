@@ -9,5 +9,5 @@ export default {
     'Pulmoner emboli: bazal segmentler önemli bir alandır.',
     'Atelektazi: özellikle aort gölgesi nedeniyle sıklıkla maskelenir.',
   ],
-  reference: 'Akciğer lob anatomisi — sol alt lob (LLL).',
+  reference: 'Akciğer lob anatomisi : sol alt lob (LLL).',
 };

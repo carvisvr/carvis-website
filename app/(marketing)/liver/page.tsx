@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import { OrganExplorer } from '@/components/organ-viewer/OrganExplorer';
 
 export const metadata: Metadata = {
-  title: 'Karaciğer modülü — Couinaud segmentleri',
+  title: 'Karaciğer modülü: Couinaud segmentleri',
   description:
     'Abdominal BT üzerinde karaciğer lezyon segmentasyonu ve Couinaud sınıflamasına göre segment lokalizasyonu.',
 };
@@ -27,7 +27,6 @@ export default function LiverPage() {
           fossası gibi anatomik anchor noktalarına dayanan centroid temelli bir heuristik ile yapılır. Bu yöntem
           yaklaşıklık içerir; raporda lokalizasyonun güven düzeyi ayrıca belirtilir.
         </p>
-        <p className="mt-3">Bu prototip araştırma ve eğitim amaçlıdır; bağımsız bir tanı aracı değildir.</p>
       </div>
     </div>
   );

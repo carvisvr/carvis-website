@@ -9,5 +9,5 @@ export default {
     'Orta lob sendromu: tekrarlayan atelektazi ile karakterize klinik durum.',
     'Primer akciğer kanseri ve metastatik tutulum bu lobda da görülebilir.',
   ],
-  reference: 'Akciğer lob anatomisi — sağ orta lob (RML).',
+  reference: 'Akciğer lob anatomisi : sağ orta lob (RML).',
 };

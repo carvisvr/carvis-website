@@ -56,7 +56,7 @@ export function OrganExplorer({ organ }: { organ: Organ }) {
     setResetToken((n) => n + 1);
   }, []);
 
-  // Global key handler — only active while the viewer is in viewport, so
+  // Global key handler: only active while the viewer is in viewport, so
   // arrow keys still scroll the page normally when the user is elsewhere.
   const viewerWrapRef = (useRef<HTMLDivElement>(null!));
 

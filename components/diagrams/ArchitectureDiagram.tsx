@@ -62,12 +62,12 @@ export function ArchitectureDiagram() {
   return (
     <svg
       ref={svgRef}
-      viewBox="0 0 800 320"
+      viewBox="0 0 1100 320"
       className="w-full h-auto"
       data-reveal="svg-draw"
       data-stagger="120"
       role="img"
-      aria-label="CARVIS mimari diyagramı: segmentasyon, lokalizasyon, klinik Q&A ve raporlama katmanları"
+      aria-label="CARVIS mimari diyagramı: segmentasyon, maske doğrulama, lokalizasyon, klinik Q&A, raporlama ve XR çıktı katmanları"
     >
       <defs>
         <style>{`
@@ -81,59 +81,75 @@ export function ArchitectureDiagram() {
 
       {/* Input */}
       <g>
-        <rect className="node" x="20" y="120" width="120" height="80" rx="2" />
-        <text className="label" x="80" y="155" textAnchor="middle">Girdi</text>
-        <text className="sub" x="80" y="172" textAnchor="middle">NIfTI / DICOM</text>
+        <rect className="node" x="20" y="120" width="110" height="80" rx="2" />
+        <text className="label" x="75" y="155" textAnchor="middle">Girdi</text>
+        <text className="sub" x="75" y="172" textAnchor="middle">NIfTI / DICOM</text>
       </g>
 
-      {/* Connections (each line has a paired data-flow-dot) */}
-      <line className="edge" x1="140" y1="160" x2="200" y2="160" />
+      <line className="edge" x1="130" y1="160" x2="170" y2="160" />
       <circle data-flow-dot className="flow" r="3" cx="0" cy="0" />
 
-      {/* nnUNet */}
+      {/* Segmentation */}
       <g>
-        <rect className="node" x="200" y="100" width="150" height="120" rx="2" />
-        <text className="label" x="275" y="135" textAnchor="middle">Segmentasyon</text>
-        <text className="sub" x="275" y="155" textAnchor="middle">nnU-Net (PyTorch)</text>
-        <text className="sub" x="275" y="172" textAnchor="middle">Beyin · Karaciğer · Akciğer</text>
+        <rect className="node" x="170" y="100" width="140" height="120" rx="2" />
+        <text className="label" x="240" y="135" textAnchor="middle">Segmentasyon</text>
+        <text className="sub" x="240" y="155" textAnchor="middle">nnU-Net (PyTorch)</text>
+        <text className="sub" x="240" y="172" textAnchor="middle">Beyin · Karaciğer · Akciğer</text>
       </g>
 
-      <line className="edge" x1="350" y1="160" x2="410" y2="80" />
+      <line className="edge" x1="310" y1="160" x2="350" y2="160" />
       <circle data-flow-dot className="flow" r="3" cx="0" cy="0" />
 
-      <line className="edge" x1="350" y1="160" x2="410" y2="240" />
+      {/* Mask validation */}
+      <g>
+        <rect className="node" x="350" y="120" width="130" height="80" rx="2" />
+        <text className="label" x="415" y="155" textAnchor="middle">Maske doğrulama</text>
+        <text className="sub" x="415" y="172" textAnchor="middle">Reject · Hedge</text>
+      </g>
+
+      <line className="edge" x1="480" y1="160" x2="520" y2="80" />
+      <circle data-flow-dot className="flow" r="3" cx="0" cy="0" />
+
+      <line className="edge" x1="480" y1="160" x2="520" y2="240" />
       <circle data-flow-dot className="flow" r="3" cx="0" cy="0" />
 
       {/* Localization */}
       <g>
-        <rect className="node" x="410" y="40" width="170" height="80" rx="2" />
-        <text className="label" x="495" y="72" textAnchor="middle">Anatomik lokalizasyon</text>
-        <text className="sub" x="495" y="90" textAnchor="middle">Harvard-Oxford</text>
-        <text className="sub" x="495" y="105" textAnchor="middle">Couinaud · Lob</text>
+        <rect className="node" x="520" y="40" width="170" height="80" rx="2" />
+        <text className="label" x="605" y="72" textAnchor="middle">Anatomik lokalizasyon</text>
+        <text className="sub" x="605" y="90" textAnchor="middle">Harvard-Oxford</text>
+        <text className="sub" x="605" y="105" textAnchor="middle">Couinaud · Lob</text>
       </g>
 
       {/* QA */}
       <g>
-        <rect className="node" x="410" y="200" width="170" height="80" rx="2" />
-        <text className="label" x="495" y="232" textAnchor="middle">Klinik Q&amp;A</text>
-        <text className="sub" x="495" y="250" textAnchor="middle">Qwen2.5-7B (llama.cpp)</text>
-        <text className="sub" x="495" y="265" textAnchor="middle">Bağlam-kilitli yanıtlama</text>
+        <rect className="node" x="520" y="200" width="170" height="80" rx="2" />
+        <text className="label" x="605" y="232" textAnchor="middle">Klinik Q&amp;A</text>
+        <text className="sub" x="605" y="250" textAnchor="middle">Qwen2.5-7B (llama.cpp)</text>
+        <text className="sub" x="605" y="265" textAnchor="middle">Bağlam-kilitli yanıtlama</text>
       </g>
 
-      <line className="edge" x1="580" y1="80" x2="640" y2="160" />
+      <line className="edge" x1="690" y1="80" x2="740" y2="160" />
       <circle data-flow-dot className="flow" r="3" cx="0" cy="0" />
 
-      <line className="edge" x1="580" y1="240" x2="640" y2="160" />
-      <circle data-flow-dot className="flow" r="3" cx="0" cy="0" />
-
-      <line className="edge" x1="580" y1="160" x2="640" y2="160" />
+      <line className="edge" x1="690" y1="240" x2="740" y2="160" />
       <circle data-flow-dot className="flow" r="3" cx="0" cy="0" />
 
       {/* Report */}
       <g>
-        <rect className="node" x="640" y="120" width="140" height="80" rx="2" />
-        <text className="label" x="710" y="155" textAnchor="middle">Rapor</text>
-        <text className="sub" x="710" y="172" textAnchor="middle">Hibrit yapılandırılmış</text>
+        <rect className="node" x="740" y="120" width="140" height="80" rx="2" />
+        <text className="label" x="810" y="155" textAnchor="middle">Rapor</text>
+        <text className="sub" x="810" y="172" textAnchor="middle">Hibrit yapılandırılmış</text>
+      </g>
+
+      <line className="edge" x1="880" y1="160" x2="920" y2="160" />
+      <circle data-flow-dot className="flow" r="3" cx="0" cy="0" />
+
+      {/* XR Output */}
+      <g>
+        <rect className="node" x="920" y="120" width="160" height="80" rx="2" />
+        <text className="label" x="1000" y="155" textAnchor="middle">XR çıktı</text>
+        <text className="sub" x="1000" y="172" textAnchor="middle">Unity · VR / AR</text>
       </g>
 
     </svg>

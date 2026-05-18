@@ -10,9 +10,9 @@ export default {
   carvis:
     'Korpus kallosum tutulumu agresif gliomların önemli bir göstergesidir; raporda lezyonun hangi segmente (genu, gövde, splenium) uzandığı belirtilir ve karşı yarımküreye geçişin niteliksel değerlendirmesi yapılır.',
   pathologies: [
-    '“Kelebek” gliom: glioblastomun bilateral hemisferik uzanım gösteren klasik bulgusu.',
+    '"Kelebek" gliom: glioblastomun bilateral hemisferik uzanım gösteren klasik bulgusudur.',
     'Demyelinizan lezyonlar: multipl sklerozda kallozal lezyonlar tanısal değere sahiptir.',
     'Diffüz aksonal hasar: travmaya bağlı kallozal mikrohemorajilerle birlikte değerlendirilir.',
   ],
-  reference: 'Harvard-Oxford subkortikal atlas / JHU ICBM-DTI-81 — corpus callosum.',
+  reference: 'Harvard-Oxford subkortikal atlas / JHU ICBM-DTI-81 : corpus callosum.',
 };

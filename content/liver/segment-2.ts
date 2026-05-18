@@ -12,5 +12,5 @@ export default {
     'Hepatoselüler karsinom: özellikle siroz zemininde sık görülür.',
     'Metastaz: kolorektal metastazların yaygın olduğu segmentlerden biri.',
   ],
-  reference: 'Couinaud sınıflaması — segment II.',
+  reference: 'Couinaud sınıflaması : segment II.',
 };

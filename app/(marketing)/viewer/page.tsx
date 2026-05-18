@@ -4,9 +4,9 @@ import { SectionHeader } from '@/components/ui/SectionHeader';
 import { LinkButton } from '@/components/ui/Button';
 
 export const metadata: Metadata = {
-  title: '3D Görüntüleyici — Hacim Render & Mesh',
+  title: '3B Görüntüleyici: Hacim Render & Mesh',
   description:
-    'CARVIS 3D görüntüleyici: beyin, karaciğer ve akciğer için hacim render (Volume Rendering) ve 3D mesh modu. nnU-Net segmentasyon maskesi gerçek zamanlı olarak üç boyutlu görselleştirilir.',
+    'CARVIS 3B görüntüleyici: beyin, karaciğer ve akciğer için hacim render (Volume Rendering) ve 3B mesh modu. nnU-Net segmentasyon maskesi gerçek zamanlı olarak üç boyutlu görselleştirilir.',
 };
 
 export default function ViewerPage() {
@@ -15,14 +15,14 @@ export default function ViewerPage() {
       {/* Header */}
       <section className="container-prose section border-b hairline">
         <div className="max-w-3xl">
-          <div className="eyebrow mb-3">3D Görüntüleyici</div>
+          <div className="eyebrow mb-3">3B Görüntüleyici</div>
           <h1 className="h-section mb-4 text-balance">
-            Hacim render ve 3D mesh ile segmentasyon görselleştirme
+            Hacim render ve 3B mesh ile segmentasyon görselleştirme
           </h1>
           <p className="lead mb-8">
-            nnU-Net çıktısı iki farklı 3D modda incelenebilir: gerçek MR hacmini doku yoğunluğuna göre
+            nnU-Net çıktısı iki farklı modda incelenebilir: gerçek MR hacmini doku yoğunluğuna göre
             işleyen <strong>Volume Render</strong> ve tümör maskesini poligon yüzeye dönüştüren{' '}
-            <strong>3D Mesh</strong>. Her iki mod da beyin, karaciğer ve akciğer için desteklenir.
+            <strong>3B Mesh</strong>. Her iki mod da beyin, karaciğer ve akciğer için desteklenir.
           </p>
           <div className="flex flex-wrap gap-3">
             <LinkButton href="/platform" variant="ghost">Platforma dön</LinkButton>
@@ -69,10 +69,10 @@ export default function ViewerPage() {
             </div>
           </div>
 
-          {/* 3D Mesh */}
+          {/* 3B Mesh */}
           <div data-reveal="fade">
             <div className="eyebrow mb-3">Mod 2</div>
-            <h2 className="h-sub mb-4">3D Mesh</h2>
+            <h2 className="h-sub mb-4">3B Mesh</h2>
             <div className="prose-body space-y-3">
               <p>
                 Segmentasyon maskesi marching-cubes algoritmasıyla poligon yüzeyine dönüştürülür.
@@ -106,7 +106,7 @@ export default function ViewerPage() {
         <SectionHeader
           eyebrow="Organ kapsamı"
           title="Her üç organ için tam görüntüleyici desteği"
-          lead="Volume render ve 3D mesh modları beyin, karaciğer ve akciğer segmentasyonlarında bağımsız olarak çalışır. Her organ kendi renk şeması ve anatomik referans katmanıyla sunulur."
+          lead="Volume render ve 3B mesh modları beyin, karaciğer ve akciğer segmentasyonlarında bağımsız olarak çalışır. Her organ kendi renk şeması ve anatomik referans katmanıyla sunulur."
         />
         <div className="grid md:grid-cols-3 gap-6">
           {[
@@ -128,7 +128,7 @@ export default function ViewerPage() {
               organ: 'Akciğer',
               color: 'text-sky-400',
               mesh: 'Nodül / Kitle (mavi tonları)',
-              volume: 'Toraks BT — akciğer penceresi',
+              volume: 'Toraks BT · akciğer penceresi',
               ref: 'Lob-bazlı lokalizasyon',
             },
           ].map((o) => (
@@ -136,7 +136,7 @@ export default function ViewerPage() {
               <h3 className={`h-sub mb-4 ${o.color}`}>{o.organ}</h3>
               <div className="space-y-3 text-[13px] text-muted">
                 <div>
-                  <span className="font-mono uppercase text-[10px] tracking-widest block mb-1">3D Mesh</span>
+                  <span className="font-mono uppercase text-[10px] tracking-widest block mb-1">3B Mesh</span>
                   <span>{o.mesh}</span>
                 </div>
                 <div>
