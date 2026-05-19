@@ -61,7 +61,7 @@ export function Hero() {
           Klinik radyoloji için karar destek
         </div>
         <h1 className="h-hero text-balance" data-anim="title" style={{ opacity: 0 }}>
-          Üç organ alanı için entegre bir yapay zekâ karar destek platformu
+          Çevrimdışı Tıbbi Görüntüleme Platformu: VR İnceleme, QA ve Otomatik Raporlama
         </h1>
         <p className="lead mt-6 max-w-2xl" data-anim="sub" style={{ opacity: 0 }}>
           CARVIS; beyin, karaciğer ve akciğer için otomatik segmentasyon, üç boyutlu anatomik inceleme
