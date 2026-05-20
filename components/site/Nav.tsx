@@ -8,6 +8,7 @@ import { useEffect, useState } from 'react';
 import { ThemeToggle } from './ThemeToggle';
 
 const items = [
+  { href: '/', label: 'Ana Sayfa' },
   { href: '/platform', label: 'Platform' },
   { href: '/brain', label: 'Beyin' },
   { href: '/liver', label: 'Karaciğer' },

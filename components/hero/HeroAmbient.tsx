@@ -86,7 +86,7 @@ export function HeroAmbient() {
           const dy = a.y - b.y;
           const d2 = dx * dx + dy * dy;
           if (d2 < linkDist2) {
-            const alpha = (1 - d2 / linkDist2) * 0.18;
+            const alpha = (1 - d2 / linkDist2) * 0.3;
             ctx!.strokeStyle = `rgba(${accent}, ${alpha})`;
             ctx!.beginPath();
             ctx!.moveTo(a.x, a.y);
@@ -99,7 +99,7 @@ export function HeroAmbient() {
       // Particles themselves: gentle pulse via sin(phase)
       for (const p of particles) {
         const pulse = 0.55 + 0.45 * Math.sin(t * 0.0008 + p.phase);
-        ctx!.fillStyle = `rgba(${accent}, ${0.22 + 0.35 * pulse})`;
+        ctx!.fillStyle = `rgba(${accent}, ${0.32 + 0.42 * pulse})`;
         ctx!.beginPath();
         ctx!.arc(p.x, p.y, p.r * (0.85 + 0.35 * pulse), 0, Math.PI * 2);
         ctx!.fill();
@@ -138,7 +138,7 @@ export function HeroAmbient() {
       ref={canvasRef}
       aria-hidden="true"
       className="absolute inset-0 pointer-events-none"
-      style={{ opacity: 0.5 }}
+      style={{ opacity: 0.72 }}
     />
   );
 }

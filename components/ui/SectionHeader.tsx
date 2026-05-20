@@ -21,10 +21,17 @@ export function SectionHeader({ index, eyebrow, title, lead, align = 'left', cla
       )}
       data-reveal="fade"
     >
-      <div className="flex items-center gap-3 mb-4 text-[11px] font-mono text-muted uppercase tracking-[0.14em]">
-        {index && <span>{index}</span>}
-        {index && eyebrow && <span className="w-4 h-px bg-border" />}
-        {eyebrow && <span>{eyebrow}</span>}
+      <div className="flex items-center gap-3 mb-4 text-[11px] font-mono uppercase tracking-[0.14em]">
+        {index && <span className="text-muted">{index}</span>}
+        {index && eyebrow && (
+          <span className="w-5 h-[2px] rounded-full bg-gradient-to-r from-accent to-accent-2" />
+        )}
+        {eyebrow && (
+          <span className="inline-flex items-center gap-2 text-accent">
+            <span className="dot-marker" />
+            {eyebrow}
+          </span>
+        )}
       </div>
       <h2 className="h-section mb-4 text-balance">{title}</h2>
       {lead && <p className="lead">{lead}</p>}

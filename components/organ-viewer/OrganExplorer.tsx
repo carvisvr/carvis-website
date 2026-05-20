@@ -19,7 +19,7 @@ const OrganViewer = dynamic(() => import('./OrganViewer').then((m) => m.OrganVie
 
 export function OrganExplorer({ organ }: { organ: Organ }) {
   const regions = regionsFor(organ);
-  const [selected, setSelected] = useState<string | null>(regions[0]?.slug ?? null);
+  const [selected, setSelected] = useState<string | null>(null);
   const [hovered, setHovered] = useState<string | null>(null);
   const [content, setContent] = useState<RegionContent | null>(null);
   const [supportsWebGL, setSupportsWebGL] = useState<boolean | null>(null);
@@ -129,6 +129,7 @@ export function OrganExplorer({ organ }: { organ: Organ }) {
               hovered={hovered}
               onHover={setHovered}
               onSelect={onSelect}
+              onReset={onReset}
               resetToken={resetToken}
             />
           </>

@@ -14,6 +14,8 @@ interface Props {
   hovered: string | null;
   onHover: (slug: string | null) => void;
   onSelect: (slug: string) => void;
+  /** Called when the user scrolls the wheel outward far enough to release focus. */
+  onReset?: () => void;
   /** Increment to force camera + autorotate state reset. */
   resetToken?: number;
 }
@@ -308,7 +310,8 @@ function CameraRig({
       target.current.set(...r.position);
       const dir = new THREE.Vector3(...r.position).normalize();
       if (dir.lengthSq() < 0.01) dir.set(0, 0.4, 1).normalize();
-      const dist = defaultDistance * 0.6;
+      // Gentle focus framing — keeps surrounding anatomy in view (was 0.6, felt too tight).
+      const dist = defaultDistance * 0.82;
       desiredPos.current.copy(new THREE.Vector3(...r.position)).add(dir.multiplyScalar(dist));
     }
     animating.current = true;
@@ -366,6 +369,38 @@ function CameraRig({
   return null;
 }
 
+// ----- Zoom-out release: scrolling the wheel outward past the overview
+//       distance deselects the focused region and returns to the full view. -----
+
+function ZoomOutReleaser({
+  selected,
+  defaultDistance,
+  controlsRef,
+  onReset,
+}: {
+  selected: string | null;
+  defaultDistance: number;
+  controlsRef: React.RefObject<OrbitControlsImpl | null>;
+  onReset?: () => void;
+}) {
+  const { camera, gl } = useThree();
+  useEffect(() => {
+    if (!selected || !onReset) return;
+    const el = gl.domElement;
+    const onWheel = (e: WheelEvent) => {
+      if (e.deltaY <= 0) return; // only react to the zoom-out direction
+      const ctrls = controlsRef.current;
+      if (!ctrls) return;
+      if (camera.position.distanceTo(ctrls.target) >= defaultDistance * 0.92) {
+        onReset();
+      }
+    };
+    el.addEventListener('wheel', onWheel, { passive: true });
+    return () => el.removeEventListener('wheel', onWheel);
+  }, [selected, defaultDistance, controlsRef, onReset, camera, gl]);
+  return null;
+}
+
 function ViewerFallback() {
   return (
     <Html center>
@@ -399,7 +434,7 @@ function useThemedTokens() {
   return tokens;
 }
 
-export function OrganViewer({ organ, selected, hovered, onHover, onSelect, resetToken = 0 }: Props) {
+export function OrganViewer({ organ, selected, hovered, onHover, onSelect, onReset, resetToken = 0 }: Props) {
   const regions = useMemo(() => regionsFor(organ), [organ]);
   const cfg = ORGAN_CONFIG[organ];
   const controlsRef = useRef<OrbitControlsImpl | null>(null);
@@ -468,6 +503,12 @@ export function OrganViewer({ organ, selected, hovered, onHover, onSelect, reset
         defaultDistance={cfg.cameraDistance}
         controlsRef={controlsRef}
         interactingRef={interactingRef}
+      />
+      <ZoomOutReleaser
+        selected={selected}
+        defaultDistance={cfg.cameraDistance}
+        controlsRef={controlsRef}
+        onReset={onReset}
       />
       <OrbitControls
         ref={controlsRef}

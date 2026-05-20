@@ -16,6 +16,8 @@ const config: Config = {
         border: 'rgb(var(--border) / <alpha-value>)',
         accent: 'rgb(var(--accent) / <alpha-value>)',
         'accent-soft': 'rgb(var(--accent-soft) / <alpha-value>)',
+        'accent-2': 'rgb(var(--accent-2) / <alpha-value>)',
+        'accent-3': 'rgb(var(--accent-3) / <alpha-value>)',
         surface: 'rgb(var(--surface) / <alpha-value>)',
       },
       fontFamily: {
