@@ -15,7 +15,7 @@
   --accent-2: 79 99 196;      /* #4F63C4  calm clinical indigo — secondary hue */
   --accent-3: 199 96 61;      /* #C7603D  warm clay — tertiary accent */
   --canvas-bg: 240 236 227;   /* #F0ECE3  slightly lighter than bg for 3D canvas */
-  --orb-opacity: 0.34;
+  --orb-opacity: 0.16;
   --grid-ink: 23 26 33;
   --card-shadow: 0 1px 2px rgb(23 26 33 / 0.04), 0 8px 24px -18px rgb(23 26 33 / 0.18);
 
@@ -36,7 +36,7 @@
   --accent-2: 129 140 248;    /* #818CF8  light indigo — secondary hue */
   --accent-3: 240 138 100;    /* #F08A64  warm coral — tertiary accent */
   --canvas-bg: 14 18 30;      /* #0E121E  canvas slightly elevated */
-  --orb-opacity: 0.45;
+  --orb-opacity: 0.24;
   --grid-ink: 232 237 245;
   --card-shadow: 0 1px 2px rgb(0 0 0 / 0.4), 0 12px 32px -22px rgb(0 0 0 / 0.7);
 }
